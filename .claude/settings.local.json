@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "PowerShell(New-Item -ItemType Directory -Force \"D:\\\\Cluade code\\\\asset\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"D:\\\\Cluade code\\\\asset\\\\src\\\\hooks\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"D:\\\\Cluade code\\\\asset\\\\src\\\\types\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"D:\\\\Cluade code\\\\asset\\\\src\\\\utils\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"D:\\\\Cluade code\\\\asset\\\\public\")"
+    ]
+  }
+}
